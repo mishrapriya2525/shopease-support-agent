@@ -43,7 +43,7 @@ def respond(message, history, request: gr.Request):
 
 demo = gr.ChatInterface(
     respond,
-    title=f"🎫 ShopEase Support Agent ({APP_VERSION})",
+    title=f"🎫 Sho ({APP_VERSION})",
     examples=["What is the refund policy?", "Mujhe damaged product mila hai",
               "Status of TKT-1002?", "How long does express delivery take?"],
 )
