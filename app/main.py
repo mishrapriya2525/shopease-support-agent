@@ -13,7 +13,7 @@ from app import agent
 from app.config import APP_VERSION
 from app.tools import TICKETS
 
-api = FastAPI(title="Priya's ShopEase Support Agent", version=APP_VERSION)
+api = FastAPI(title="ShopEase Support Agent", version=APP_VERSION)
 
 
 class ChatRequest(BaseModel):
